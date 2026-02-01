@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Api DummyJson</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+    <div class="titulo">
+        <h1>Practica con API</h1>
+        <p>Catalogo de productos DummyJson</p>
+    </div>
+
+    <div class="buscador">
+        <input type="text" id="inputBuscar" placeholder="Buscar productos">
+        <button id="btnBuscar">Buscar</button>
+    </div>
+</header>
+
+<main>
+    <section id="lista"></section>
+
+    <div class="paginacion">
+        <button id="btnAnt">Anterior</button>
+        <span id="txtPagina">Pagina 1</span>
+        <button id="btnSig">Siguiente</button>
+    </div>
+</main>
+
+<div id="modal" class="oculto">
+    <div class="modal-box">
+        <button id="cerrarModal">X</button>
+        <div id="detalle"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
